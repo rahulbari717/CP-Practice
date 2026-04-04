@@ -1,0 +1,1 @@
+{"name":"Local: bit++","url":"/home/lenovo/Documents/CP-Practice/codeforces/800/bit++.cpp","tests":[{"id":1774956228351,"input":"1\n++x","output":"1"},{"id":1774956245664,"input":"2\nx++\n--x","output":"0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/lenovo/Documents/CP-Practice/codeforces/800/bit++.cpp","group":"local","local":true}
