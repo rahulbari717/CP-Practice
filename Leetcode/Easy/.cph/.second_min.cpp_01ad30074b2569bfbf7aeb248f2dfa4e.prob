@@ -1,0 +1,1 @@
+{"name":"Local: second_min","url":"/home/lenovo/Documents/CP-Practice/Leetcode/Easy/second_min.cpp","tests":[{"id":1775888502845,"input":"7\n16.14 19.33 22.57 8.15 25.39 23.26 20.09 ","output":"16.14"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/lenovo/Documents/CP-Practice/Leetcode/Easy/second_min.cpp","group":"local","local":true}

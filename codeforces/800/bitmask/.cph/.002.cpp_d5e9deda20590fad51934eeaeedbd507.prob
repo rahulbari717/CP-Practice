@@ -1,0 +1,1 @@
+{"name":"Local: 002","url":"/home/lenovo/Documents/CP-Practice/codeforces/800/bitmask/002.cpp","tests":[{"id":1778070707624,"input":"3\nABC\nC?B\nBCA\nBCA\nCA?\nABC\n?AB\nBCA\nABC\n","output":"A\nB\nC\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/lenovo/Documents/CP-Practice/codeforces/800/bitmask/002.cpp","group":"local","local":true}
